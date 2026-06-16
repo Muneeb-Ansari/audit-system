@@ -1,0 +1,62 @@
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* @keyframes gradientMove {
+  0% {
+    background-position: left;
+  }
+
+  50% {
+    background-position: right;
+  }
+
+  100% {
+    background-position: left;
+  }
+}
+
+.auth-gradient {
+  background: linear-gradient(
+    -45deg,
+    #fd514e,
+    #fe9b20,
+    #fd514e,
+    #fe9b20
+  );
+
+  background-size: 300% 300%;
+  animation: gradientMove 8s ease infinite;
+} */
+@layer base {
+    :root {
+        --primary: 6 98% 65%;
+        /* #fd514e */
+        --primary-foreground: 0 0% 100%;
+
+        --secondary: 34 99% 56%;
+        /* #fe9b20 */
+        --secondary-foreground: 0 0% 100%;
+    }
+}
+
+
+.auth-gradient {
+    background: linear-gradient(-45deg,
+            #fd514e,
+            #fe9b20,
+            #fd514e,
+            #fe9b20);
+    background-size: 300% 300%;
+    /* animation: move 8s ease infinite; */
+}
+
+/* @keyframes move {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+} */
